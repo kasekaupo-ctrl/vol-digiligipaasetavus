@@ -1,0 +1,59 @@
+/* Cookie Notice: keep the original layout and consent functionality. */
+body.vol-digi-cookie #cookie-notice,
+body.vol-digi-cookie #cookie-notice .cookie-notice-container {
+    background: #202830 !important;
+    color: #fff !important;
+}
+body.vol-digi-cookie #cookie-notice .cn-text-container,
+body.vol-digi-cookie #cookie-notice .cn-text-container a {
+    color: #fff !important;
+    opacity: 1 !important;
+}
+body.vol-digi-cookie #cookie-notice a:not(.cn-button) {
+    color: #fff !important;
+    text-decoration: underline !important;
+}
+body.vol-digi-cookie #cookie-notice :is(.cn-button, button) {
+    color: #202830 !important;
+    background: #fff !important;
+    border: 2px solid #fff !important;
+    opacity: 1 !important;
+}
+body.vol-digi-cookie #cookie-notice :is(.cn-button, button):hover {
+    background: #e5eef5 !important;
+    color: #202830 !important;
+}
+body.vol-digi-cookie #cookie-notice .cn-close-icon {
+    opacity: 1 !important;
+}
+body.vol-digi-cookie #cookie-notice .cn-close-icon::before,
+body.vol-digi-cookie #cookie-notice .cn-close-icon::after {
+    background-color: #fff !important;
+}
+
+/* A light and dark ring remains discernible on different backgrounds. */
+body.vol-digi-focus :focus-visible {
+    outline: 3px solid #143a66 !important;
+    outline-offset: 3px !important;
+    box-shadow: 0 0 0 3px #fff !important;
+}
+
+body.vol-digi-skip .vol-digi-skip-link {
+    position: fixed !important;
+    top: 12px !important;
+    left: 12px !important;
+    max-width: calc(100vw - 24px) !important;
+    padding: 12px 18px !important;
+    background: #202830 !important;
+    color: #fff !important;
+    font-weight: 600 !important;
+    text-decoration: underline !important;
+    z-index: 999999 !important;
+    transform: translateY(-200px) !important;
+}
+body.vol-digi-skip .vol-digi-skip-link:focus {
+    transform: none !important;
+    outline: 3px solid #fff !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 5px #143a66 !important;
+}
